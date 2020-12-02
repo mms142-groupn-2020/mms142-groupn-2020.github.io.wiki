@@ -2,11 +2,11 @@
 
 Financial Technology or more widely known as FinTech, is coined to refer to the emerging technology that looks to revolutionize financial services through automation and improvement of its usage and delivery. In a nutshell, it is the synergy of financial services and information technology. Fintech is used by consumers, companies, business owners, developers, and start-ups to help manage the different financial processes and operations through the use of specific algorithms and software. The use of fintech is not only through desktops, but also on mobile devices like tablets and smartphones where users can do trading, banking, investing, and delve into cryptocurrencies. Fintech aims to make the different financial services available, to be accessible to everyone.
 
-Fintech was originally used by financial institutions at the back end - the repository of technology and data that acts as the online footprint of financial institutions. It has now shifted to more consumer-driven services which means fintech also includes services that cater to education, fundraising or crowdfunding services like gofundme or kickstarter, and more.
+Fintech was originally used by financial institutions at the back end - the repository of technology and data that acts as the online footprint of financial institutions. It has now shifted to more consumer-driven services which means fintech also includes services that cater to education, fundraising or crowdfunding services like Gofundme or Kickstarter, and more.
 
 The development of cryptocurrencies was also made possible through fintech. Bitcoin is the prime example of a digital asset that is based on a decentralized structure through blockchain. 
 
-_RESOURCES_:
+## References
 
 https://www.e-zigurat.com/innovation-school/blog/evolution-of-fintech/
 
@@ -26,9 +26,9 @@ https://en.wikipedia.org/wiki/Blockchain
 
 
 # History of Financial Technology
-Started in 1866 by the first transatlantic cable laid for financial globalization, Financial Technology has evolved more than ever over the centuries. Giovanni Caselli was one of the first few inventors who ever made banking transactions develop into more accessible, quick, and easier steps when he created the pantelegraph to verify these very transactions. After these developments sparked innovations and ideas as to how banking could be made easier, the rest was history! However, the term financial technology wasn’t coined until 127 years after it was developed. The true evolution of technology in the finances department began in the 1950s when the automated teller machine and the credit card were born. Nowadays, faster transactions are made possible even with just the click on your mobile phone. Other companies have even made it more accessible by creating different mobile applications for on-the-go cashless transactions. All the way from FinTech 1.0, many countries have further developed their technology to come to where we are now, FinTech 3.5! 
+Started in 1866 by the first transatlantic cable laid for financial globalization, Financial Technology has evolved more than ever over the centuries. Giovanni Caselli was one of the first few inventors who made banking transactions develop into more accessible, quick, and easier steps when he created the pantelegraph to verify these very transactions. After these developments sparked innovations and ideas as to how banking could be made easier, the rest was history! However, the term financial technology wasn’t coined until 127 years after it was developed. The true evolution of technology in the finances department began in the 1950s when the automated teller machine and the credit card were born. Nowadays, faster transactions are made possible even with just a click on your mobile phone. Other companies have even made it more accessible by creating different mobile applications for on-the-go cashless transactions. All the way from FinTech 1.0, many countries have further developed their technology to come to where we are now, FinTech 3.5! 
 
-_RESOURCES_:
+## References
 
 https://gatehub.net/blog/history-of-fintech/
 
@@ -88,13 +88,13 @@ Investment, Trading, Insurance, Advising, and Risk management are all very diffe
 
 **Lending/Borrowing**
 
-Fintech focusing on lending and borrowing services aims to improve the traditional and "outdated" system and processes of money-lending offered by institutional entities like banks. They offer streamlined, structured and cost-effective lending and borrowing processes.
+Fintech focusing on lending and borrowing services aims to improve the traditional and "outdated" system and processes of money-lending offered by institutional entities like banks. They offer streamlined, structured, and cost-effective lending and borrowing processes.
 
 > 1. Akulaku 
 > 2. LoanSolutions
 > 3. Uploan
 
-_RESOURCES_:
+## References
 
 https://www.thestreet.com/technology/what-is-fintech-14885154
 
