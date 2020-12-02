@@ -114,6 +114,20 @@ https://fintechnews.ph/fintech-startups-philippines/
 
 
 # How Financial Technology Disrupted the Industry
-Aenean sed placerat tellus. Pellentesque et ligula diam. Nulla maximus tristique augue at fringilla. Mauris porttitor ligula at nulla accumsan interdum. Nam dictum, elit vitae vehicula dictum, nisl quam aliquet orci, at consectetur nunc nisi et turpis. Duis sodales metus in dui dapibus placerat. Suspendisse in turpis at ante eleifend fringilla. Nam consequat, dolor a faucibus tempor, ante arcu fringilla elit, quis porttitor ligula nisl ac ante. Vestibulum quis nulla eu nisi commodo pretium. Vivamus et dolor sed justo lobortis mattis sollicitudin vel turpis.
+According to a study conducted by csus.edu, Americans spend a whopping 37 billion hours per year in ‘waiting lines’ since the 90s. From long grocery lane cash registers to ATMs and physical bank services’ queue, the waiting time is just unbearable. Financial Technology or FinTech paved the way to reduce this daunting situation for face to face transactions. The notion of providing excellent customer service to a multitude of people all at the same time without having to spend so many hours on queue and with the help of technological advancements like AI or artificial intelligence has made FinTech a cutting edge over traditional banking. Fund transfers and online remittance tools, mobile wallets, online payments, platforms for shopping and entity-to-entity (personal and commercial), insurance aggregators, automated investment management advisors, peer-to-peer (P2P) lending and crowdfunding tools , financial assets trading platforms are just some of the many optimizations that FinTech has. Cashless is probably the word that FinTech boasts when it comes to one of its contemporary innovations. The threat to privacy and security make FinTech unsatisfactory to its users and would prefer traditional banking or personal transactions albeit it guarantees convenience.
 
-Morbi accumsan vel ligula sed rhoncus. Proin faucibus sed massa et tempor. Aliquam pellentesque pellentesque justo ac tristique. Mauris ac massa sit amet velit euismod dignissim ut vitae tellus. Proin sagittis risus ligula, eget convallis justo pharetra at. Phasellus finibus ante a augue accumsan, ullamcorper ultrices leo feugiat. Duis luctus imperdiet lacinia. Cras ut vehicula leo. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Aliquam pellentesque euismod bibendum. Mauris et nibh blandit, elementum erat vitae, suscipit ligula.
+Regardless of this threat, there is still no doubt that FinTech made the financial industry a different ball-game for everyone else. INSTAREM, a leading financial and motivational website listed the 8 ways of how FinTech is disrupting financial services for the better, here are they:
+> 1. Online Cashless Transaction Systems Facilitate Seamless Online Shopping Through eCommerce Sites Like Amazon, eBay, Alibaba, etc.
+> 2. Corporate Online Payment Systems Enable Firms to Collect Payments on Services Rendered & Make Payments on Services Utilised
+> 3. Trading Platforms Collect & Analyse User and Market Data To Uncover Trends, Provide Aggregated Market Views, Make Forecasts And Increase The Profit Potential Of Traders And Firms
+> 4. Online and Mobile Banking/Money Transfer Solutions Speed up Transactions, Reduce The Need For Paper-Based Currency (Cash, Cheques) And Improve Financial Traceability
+> 5. Automated, Algorithm-Driven Wealth Management and Personal Finance Systems Provide Accurate Transactional and Contextual Data to Enable Users to Take Appropriate Financial Decisions with Little or No Human Supervision
+> 6. Fintech Is Challenging Traditional Insurance Companies’ Positions in the Value Chain by Enabling the Creation Of Products Tailored To Customers’ Specific Needs
+> 7. Peer-To-Peer (P2P) Lending Platforms Enable Individuals to Borrow and Lend Money without the Involvement of Intermediary Financial Institutions
+> 8. New Cutting-Edge Technologies Are Strengthening Cyber Security and National Financial Security
+
+## References
+
+https://www.csus.edu/indiv/b/blakeh/mgmt/documents/opm101supplc.pdf
+
+https://www.instarem.com/blog/8-ways-fintech-is-disrupting-financial-services-for-the-better/
