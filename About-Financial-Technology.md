@@ -114,19 +114,22 @@ https://fintechnews.ph/fintech-startups-philippines/
 
 
 # How Financial Technology Disrupted the Industry
-According to a study conducted by csus.edu, Americans spend a whopping 37 billion hours per year in ‘waiting lines’ since the 90s. From long grocery lane cash registers to ATMs and physical bank services’ queue, the waiting time is just unbearable. Financial Technology or FinTech paved the way to reduce this daunting situation for face to face transactions. The notion of providing excellent customer service to a multitude of people all at the same time without having to spend so many hours on queue and with the help of technological advancements like AI or artificial intelligence has made FinTech a cutting edge over traditional banking. Fund transfers and online remittance tools, mobile wallets, online payments, platforms for shopping and entity-to-entity (personal and commercial), insurance aggregators, automated investment management advisors, peer-to-peer (P2P) lending and crowdfunding tools , financial assets trading platforms are just some of the many optimizations that FinTech has. Cashless is probably the word that FinTech boasts when it comes to one of its contemporary innovations. The threat to privacy and security make FinTech unsatisfactory to its users and would prefer traditional banking or personal transactions albeit it guarantees convenience.
+Financial technology, in essence, changed the way we can access our finances, and it has since grown to encompass a plethora of other applications that are more consumer-focused. At present, it is already possible to manage funds, trade stocks, pay for food, or manage insurance through this technology. The notion of providing excellent customer service to a multitude of people all at the same time without having to spend so many hours in the queue and with the help of technological advancements like artificial intelligence (AI) makes fintech a cutting-edge innovation—one that is several steps ahead of traditional banking. Fund transfers and online remittance tools, mobile wallets, online payments, platforms for shopping, insurance aggregators, automated investment management advisors, peer-to-peer (P2P) lending and crowdfunding tools, financial assets, and trading platforms are just some of the many optimizations that fintech has made possible. "Cashless" is probably the word that fintech boasts about when it comes to its contemporary innovations. On the downside, the threat to privacy and security makes fintech unsatisfactory to its users and many would prefer traditional banking or face-to-face transactions even though fintech guarantees convenience.
 
-Regardless of this threat, there is still no doubt that FinTech made the financial industry a different ball-game for everyone else. INSTAREM, a leading financial and motivational website listed the 8 ways of how FinTech is disrupting financial services for the better, here are they:
-> 1. Online Cashless Transaction Systems Facilitate Seamless Online Shopping Through eCommerce Sites Like Amazon, eBay, Alibaba, etc.
-> 2. Corporate Online Payment Systems Enable Firms to Collect Payments on Services Rendered & Make Payments on Services Utilised
-> 3. Trading Platforms Collect & Analyse User and Market Data To Uncover Trends, Provide Aggregated Market Views, Make Forecasts And Increase The Profit Potential Of Traders And Firms
-> 4. Online and Mobile Banking/Money Transfer Solutions Speed up Transactions, Reduce The Need For Paper-Based Currency (Cash, Cheques) And Improve Financial Traceability
-> 5. Automated, Algorithm-Driven Wealth Management and Personal Finance Systems Provide Accurate Transactional and Contextual Data to Enable Users to Take Appropriate Financial Decisions with Little or No Human Supervision
-> 6. Fintech Is Challenging Traditional Insurance Companies’ Positions in the Value Chain by Enabling the Creation Of Products Tailored To Customers’ Specific Needs
-> 7. Peer-To-Peer (P2P) Lending Platforms Enable Individuals to Borrow and Lend Money without the Involvement of Intermediary Financial Institutions
-> 8. New Cutting-Edge Technologies Are Strengthening Cyber Security and National Financial Security
+Regardless of several threats and disadvantages, there is still no doubt that fintech made a lasting impact on the financial industry. Below are some of the ways by which fintech is disrupting financial services for the better: 
+
+> 1. Online cashless transaction systems facilitate seamless online shopping through eCommerce sites like Amazon, eBay, and Alibaba
+> 2. Corporate online payment systems enable firms to collect payments on services rendered & make payments on services utilized
+> 3. Trading platforms collect and analyze user and market data to uncover trends, provide aggregated market views, make forecasts and increase the profit potential of traders and firms
+> 4. Online and mobile banking/money transfer solutions speed up transactions, reduce the need for paper-based currency (cash, cheques), and improve financial traceability
+> 5. Automated, algorithm-driven wealth management and personal finance systems provide accurate transactional and contextual data to enable users to take appropriate financial decisions with little or no human supervision
+> 6. Fintech is challenging traditional insurance companies’ positions in the value chain by enabling the creation of products tailored to customers’ specific needs
+> 7. Peer-to-peer (P2P) lending platforms enable individuals to borrow and lend money without the involvement of intermediary financial institutions
+> 8. New cutting-edge technologies are strengthening cybersecurity and national financial security
 
 ## References
+
+https://www.thestreet.com/technology/what-is-fintech-14885154
 
 https://www.csus.edu/indiv/b/blakeh/mgmt/documents/opm101supplc.pdf
 
