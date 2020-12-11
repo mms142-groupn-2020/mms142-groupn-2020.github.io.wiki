@@ -1,10 +1,10 @@
 # What is Financial Technology? 
 
-**Financial technology**, or more widely known as **fintech**, refers to the emerging technology that looks to revolutionize financial services through automation and improvement of its usage and delivery. In a nutshell, it is the synergy of financial services and information technology. Fintech is used by consumers, companies, business owners, developers, and start-ups to help manage the different financial processes and operations through the use of specific algorithms and software. The use of fintech is not only through desktops, but also on mobile devices like tablets and smartphones where users can do trading, banking, investing, and delve into cryptocurrencies. Fintech aims to make the different financial services available, to be accessible to everyone.
+**Financial technology**, or more widely known as **fintech**, refers to the emerging technology that looks to revolutionize financial services through automation and improvement of its usage and delivery. In a nutshell, it is the synergy of financial services and information technology. Fintech is used by consumers, companies, business owners, developers, and start-ups to help manage the different financial processes and operations through the use of specific algorithms and software. The use of fintech is not only limited to desktop computers, but also on mobile devices such as tablets and smartphones where users can partake in trading, banking, investing, and even delve into cryptocurrencies. Fintech aims to make different financial services available—to be accessible to everyone.
 
-Fintech was originally used by financial institutions at the back end - the repository of technology and data that acts as the online footprint of financial institutions. It has now shifted to more consumer-driven services which means fintech also includes services that cater to education, fundraising, or crowdfunding services like Gofundme or Kickstarter and more.
+Fintech was originally used by financial institutions at the back end—the repository of technology and data that acts as the online footprint of financial institutions. It has now shifted to more consumer-driven services which means fintech also includes services that cater to education, fundraising, or crowdfunding services like GoFundMe, Kickstarter, and more.
 
-The development of cryptocurrencies was also made possible through fintech. Bitcoin is the prime example of a digital asset that is based on a decentralized structure through blockchain. 
+The development of cryptocurrencies was also made possible through fintech. Bitcoin is the prime example of a digital asset that is based on a decentralized structure through blockchain.
 
 ## References
 
@@ -26,7 +26,9 @@ https://en.wikipedia.org/wiki/Blockchain
 
 
 # History of Financial Technology
-Started in 1866 by the first transatlantic cable laid for financial globalization, financial technology has drastically evolved over the years. Giovanni Caselli was one of the first few inventors who made banking transactions develop into more accessible, quick, and easier steps when he created the pantelegraph to verify these very transactions. After these developments sparked innovations and ideas as to how banking could be made easier, the rest was history! However, the term financial technology wasn’t coined until 127 years after it was developed. The true evolution of technology in the finances department began in the 1950s when the automated teller machine and the credit card were born. Nowadays, faster transactions are made possible even with just a click on your mobile phone. Other companies have even made it more accessible by creating different mobile applications for on-the-go cashless transactions. All the way from Fintech 1.0, many countries have further developed their technology to come to where we are now, Fintech 3.5! 
+Started in 1866 by the first transatlantic cable laid for financial globalization, financial technology has drastically evolved over the years. Giovanni Caselli was one of the first few inventors who made banking transactions develop into quicker, easier, and more accessible steps when he created the pantelegraph to verify these very transactions. After these developments sparked innovations and ideas as to how banking could be made easier, and the rest was history. However, the term financial technology was not coined until 127 years after it was developed.
+
+The true evolution of technology in the finances department began in the 1950s when the automated teller machine (ATM) and the credit card were born. Nowadays, faster transactions are made possible even with just a click on your mobile phone. Other companies have even made it more accessible by creating different mobile applications for on-the-go cashless transactions. All the way from Fintech 1.0, many countries have further developed their technology to come to where we are now: Fintech 3.5!
 
 ## References
 
@@ -38,9 +40,7 @@ https://www.getsmarter.com/blog/market-trends/the-history-of-fintech/
 
 
 # Services Offered by Financial Technology
-Fintech has been around for quite some time now, and it is rapidly growing over the past few years, as seen on many of the technologies, platforms, and services that we use today. It is an innovative technology designed to compete with the brick and mortar financial industry and improve the facilitation of various monetary activities across multiple sectors and areas.
-
-There are many services confined within fintech that can fall under different and multiple financial areas such as 
+Fintech has been around for quite some time now, and it is rapidly growing over the past few years, as seen on many of the technologies, platforms, and services that we use today. It is an innovative technology designed to compete with the brick-and-mortar financial industry and improve the facilitation of various monetary activities across multiple sectors and areas. There are many services made possible by fintech that fall under multiple sectors in the ecosystem of financial services.
 
 > 1. Banking/Payment Services
 > 2. Crowdfunding Services/Platforms
@@ -49,9 +49,9 @@ There are many services confined within fintech that can fall under different an
 > 5. Insurance/Robo-advising/Risk Management
 > 6. Lending/Borrowing
 
-**Banking/Payment Services**
+**Banking and Payment**
 
-Banking and Payment Services is one of the most popular and widely used fintech today. With the mobility and convenience it offers, many people today prefer entrusting their money within digital banks or brick and mortar banks with smooth and seamless digital banking applications. These services facilitate storing and moving money across different platforms, as well as savings and budgeting. Services under this category are:
+Banking and payment services are among the most popular and widely used fintech today. With the mobility and convenience that fintech offers, many people today prefer entrusting their money within digital banks or brick-and-mortar banks with smooth and seamless digital banking applications. These services facilitate storing and moving money across different platforms, as well as savings and budgeting. Services under this category are:
 
 > 1. Digital and Mobile Banking
 > > * CIMB
@@ -64,29 +64,29 @@ Banking and Payment Services is one of the most popular and widely used fintech 
 > > * Venmo
 > > * G-cash
 
-**Crowdfunding Services/Platforms**
+**Crowdfunding**
 
-Crowdfunding services and platforms are identical to payment services with slight differences because crowdfunding services and platforms are meant to deal with a larger audience and number of people transferring or pooling a certain amount of money to one person or account all at the same time. 
+Crowdfunding services and platforms are intrinsically similar to payment services with one major difference being that crowdfunding is, in essence, a process in which individuals or groups pool money or other resources to fund projects and causes initiated by other people and organizations. Crowdfunding is drastically changing how entrepreneurs bring new products to the market. It has helped thousands of individuals to raise money and launch products or projects successfully.
 
 > 1. GoFundMe
 > 2. Patreon
 
-**Blockchain/Cryptocurrency**
+**Blockchain and Cryptocurrency**
 
-Cryptocurrency refers to a variety of digital or virtual currency, and blockchain is a type of technology employed by the cryptocurrency industry.
+Cryptocurrency refers to a variety of digital or virtual currencies such as Bitcoin. Blockchain, on the other hand, is a technology that forms the bedrock for cryptocurrencies. Digital money may not be a substitute for real currency, but it can become an impetus for the formation of a new currency system through which underdeveloped countries have a greater chance of participating in financial transactions and boost their own economic and social prospects.
 
 > 1. Bitcoin
 > 2. Litecoin
 
-**Investment/Trading and Insurance/Robo-advising/Risk Management**
+**Investment, Trading, Insurance and Risk Management**
 
-Investment, Trading, Insurance, Advising, and Risk management are all very different types of financial activities but are commonly grouped because of the tasks they perform and the scope they cover. These include stocks and trading patterns, data analysis for investment, and machine learning for risk management and advising.
+Investment, trading, insurance, robo-advising, and risk management may all be very different types of financial activities, but they are essentially related to each other in complex ways. These include stocks and trading patterns, data analysis for investment, and machine learning for risk management and advising. Robo-advisors, for instance, are digital platforms that provide automated, algorithm-driven investment services.
 
 > 1. eToro 
 > 2. Plus500
 > 3. Markets.com
 
-**Lending/Borrowing**
+**Lending**
 
 Fintech focusing on lending and borrowing services aims to improve the traditional and "outdated" system and processes of money-lending offered by institutional entities like banks. They offer streamlined, structured, and cost-effective lending and borrowing processes.
 
@@ -114,9 +114,11 @@ https://fintechnews.ph/fintech-startups-philippines/
 
 
 # How Financial Technology Disrupted the Industry
-Financial technology, in essence, changed the way we can access our finances, and it has since grown to encompass a plethora of other applications that are more consumer-focused. At present, it is already possible to manage funds, trade stocks, pay for food, or manage insurance through this technology. The notion of providing excellent customer service to a multitude of people all at the same time without having to spend so many hours in the queue and with the help of technological advancements like artificial intelligence (AI) makes fintech a cutting-edge innovation—one that is several steps ahead of traditional banking. Fund transfers and online remittance tools, mobile wallets, online payments, platforms for shopping, insurance aggregators, automated investment management advisors, peer-to-peer (P2P) lending and crowdfunding tools, financial assets, and trading platforms are just some of the many optimizations that fintech has made possible. "Cashless" is probably the word that fintech boasts about when it comes to its contemporary innovations. On the downside, the threat to privacy and security makes fintech unsatisfactory to its users and many would prefer traditional banking or face-to-face transactions even though fintech guarantees convenience.
+Financial technology, in essence, changed the way we can access our finances, and it has since grown to encompass a plethora of other applications that are more consumer-focused. At present, it is already possible to manage funds, trade stocks, pay for food, or manage insurance through this technology. The notion of providing excellent customer service to a multitude of people all at the same time without having to spend so many hours in the queue and with the help of technological advancements like artificial intelligence (AI) makes fintech a cutting-edge innovation—one that is several steps ahead of traditional banking. Fund transfers and online remittance tools, mobile wallets, online payments, platforms for shopping, insurance aggregators, automated investment management advisors, peer-to-peer (P2P) lending and crowdfunding tools, financial assets, and trading platforms are just some of the many optimizations that fintech has made possible.
 
-Regardless of several threats and disadvantages, there is still no doubt that fintech made a lasting impact on the financial industry. Below are some of the ways by which fintech is disrupting financial services for the better: 
+On the downside, the threat to privacy and security makes fintech unsatisfactory to its users and many would still prefer traditional banking or face-to-face transactions even as fintech guarantees convenience. Regardless of several threats and disadvantages, there is still no doubt that fintech made a lasting impact on the financial industry. 
+
+Below are some of the ways by which fintech is disrupting financial services for the better: 
 
 > 1. Online cashless transaction systems facilitate seamless online shopping through eCommerce sites like Amazon, eBay, and Alibaba
 > 2. Corporate online payment systems enable firms to collect payments on services rendered & make payments on services utilized
